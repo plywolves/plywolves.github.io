@@ -4,7 +4,7 @@ title: About the Plywolves
 ---
 
 
-## *Plywolves is a rookie team that made our debut in 2026 and consists of five team members:*
+## *Plywolves is the newest team at JJHS. We made our debut in 2026 and consists of five team members:*
 
 * ## **Andrew Oliver, team captain**
 * ## **Arka Iyengar, main coder**
